@@ -1,7 +1,7 @@
-Privacy Policy for Nardly
-Effective date: December 27, 2026
+# Privacy Policy for Nardly
+**Effective date:** December 27, 2026
 AE Labs Software (“we”, “us”, or “our”) provides Nardly, a single-player backgammon and Long Nardi game.
-Information and game data
+## Information and game data
 Nardly does not require an account. The app stores game saves, daily puzzle progress, and settings such as sound and haptic preferences on your device so that you can resume playing and retain your preferences.
 Nardly does not use advertising or analytics services, and we do not receive your gameplay data from the app.
 Device backup
